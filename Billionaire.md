@@ -111,4 +111,8 @@ Btw this page is the First sketch of my thoughts. I will probably add more thoug
   	- SpaceX never worked in space
   	- Uber didn't come from a taxi company
   	- Vinod Khosla: "No matter where I look, I can't think of a single example where somebody knew the area caused a large innovation.
-
+- Prediction
+	- I am trying to learn how to spot people and ideas which can become hugely successful, kind of like YC, Peter Thiel, and all other investors.
+ 		- It will help me to choose which ideas to work
+   		- I think there are certain traits of people and of ideas which can become very successful
+     		- To learn what they are, I think you need to look at the past  
